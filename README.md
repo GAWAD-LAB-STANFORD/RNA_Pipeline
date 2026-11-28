@@ -53,8 +53,6 @@
 
 ## What It Does Exactly
 
-![Pipeline Graphic](pipeline_graphic.png)
-
 ### submit_all.sh
 - **0_demultiplexer.sh** - Demultiplexing will be done if specified
 - **1_split_fastqs.sh** - For each sample, a job will be run to do the following:
